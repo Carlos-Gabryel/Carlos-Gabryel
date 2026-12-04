@@ -1,48 +1,26 @@
-<div align="center">
- <h2>You look kinda SUS 🤔</h2>
- 
- <div align="left">
-  <div style="display: inline_block">
-    <h3> About me: </h3>
-    <p>- 👨‍💻 | Programmer | JavaScript | TypeScript | React | Java | Git |</p>
-    <a>
-    <img alt="image" src="./image/image.png" width="30%" align="right" style="margin-top: 80px">
-    </a>
-    <p>- 🇧🇷 Recife - PE, Brazil.</p>
-  </div>
+### Hi, I'm Carlos Gabryel 👋
 
-  <div style="display: inline_block">
-    <h3> Stacks: </h3>
-    <a>
-    <img align="center" alt="JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
-    </a>
-  </div><br>
-  
-  <div style="display: inline_block">
-    <h3> In Progress: </h3>
-    <a>
-    <img align="center" alt="JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    </a>
-  </div><br>
-  
-  <div style="display: inline_block">
-    <h3> Contact: </h3>
-    <a href="https://www.linkedin.com/in/carlos-gabryel/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-    <a href = "mailto: cgabryelfm@gmail.com"><img src="https://img.shields.io/badge/-email-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  </div>
+**Software Engineer — Full-stack & Systems** · Recife, Brazil (UTC−3) · open to remote work
 
-  <div style="display: inline_block">
-  <a>
-    <img alt="image" src="./image/topete.png" width="11%" align="left" style="margin-right:px">
-    </a>
-    <img height="180em" align="center" style="margin-left: 40px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlos-Gabryel&layout=compact&langs_count=16&theme=maroongold"/>
-    <img height="180em" align="center" style="margin-left: 0px" src="https://github-readme-stats.vercel.app/api?username=Carlos-Gabryel&show_icons=true&theme=maroongold&include_all_commits=true&count_private=true"/>
-    <a>
-    <img alt="image" src="./image/image2.png" width="20%" align="center" style="margin-left: 0px">
-    </a>
-  </div>
-</div>
- 
-![snake gif](https://github.com/Carlos-Gabryel/Carlos-Gabryel/blob/output/github-contribution-grid-snake.svg)
-  </a>
-</div>
+I build and ship complete products end to end: desktop apps, backend services, C/C++ plugins, ESP32 firmware and reverse-engineered drivers.
+
+- 🎥 **Founder of LiveHub**, a desktop toolkit for live streamers (used by 25 streamers): unified multi-platform chat, alerts, OBS integration, signed auto-updates and a Cloudflare Workers license server.
+- 🧑‍💼 **Co-founder & Product Owner at FR Desenvolvimento**, building [MoniqueBot](https://moniquebot.com.br), an AI personal assistant.
+- 🧙 **Godric's Hollow**, a Hogwarts Legacy roleplay server (~150 average players): gameplay systems and a C++ multiplayer mod.
+- 🛠️ Previously the sole IT professional for a 120-person events company (servers, networks, security).
+
+#### Featured open source
+| Project | What it is | Stack |
+|---|---|---|
+| [LiveHub-multistream](https://github.com/Carlos-Gabryel/LiveHub-multistream) | OBS plugin: multistreaming and a vertical canvas with dedicated NVENC encoders, CI on Windows/macOS/Linux | C/C++, libobs, Qt6, CMake |
+| [SwitchKBM](https://github.com/Carlos-Gabryel/SwitchKBM) | Play on Nintendo Switch with PC keyboard and mouse through an ESP32 that emulates a Bluetooth controller | C, ESP-IDF, BTstack, Python |
+| [AmpControl](https://github.com/Carlos-Gabryel/ampcontrol) | Discord bot that manages game servers via CubeCoders AMP: idle auto-shutdown, encrypted secrets, multi-arch releases | Go, systemd |
+| [distribuidor-de-eventos](https://github.com/Carlos-Gabryel/distribuidor-de-eventos) | Delivers Pokémon Mystery Gift events through an ESP32 Wi-Fi board (Windows and Android) | Python, ESP-IDF |
+
+#### Tech
+**Languages:** Python · TypeScript/JavaScript · Go · C · C++ · Java · SQL
+**Backend & Web:** Node.js · Fastify · BullMQ · Prisma · React · Supabase · OAuth 2.0
+**Infra:** PostgreSQL · Redis · Docker · Linux/systemd · Cloudflare Workers · GitHub Actions
+**Systems:** libobs/Qt6 · ESP32 · Bluetooth HID · ffmpeg/NVENC · Ghidra · QEMU/VFIO
+
+📫 [LinkedIn](https://www.linkedin.com/in/carlos-gabryel/) · cgabryelfm@gmail.com
